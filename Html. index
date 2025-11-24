@@ -1,0 +1,93 @@
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Simple Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+        }
+        header {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        section {
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: auto;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #333;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Simple Website</h1>
+    </header><section>
+    <div class="card">
+        <h2>Hello!</h2>
+        <p>This is a clean and simple website template. You can edit the text, colors, and layout to fit your style.</p>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>About Me</h2>
+        <p>Hi, I'm Jamy — a student exploring tech, electrical engineering, and web development. I enjoy building projects, learning new skills, and creating digital content.</p>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>Python (beginner)</li>
+            <li>Content Creation</li>
+            <li>Electrical Engineering Basics</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>Projects</h2>
+        <p>Here are some things I'm working on or planning to build:</p>
+        <ul>
+            <li>Personal Website</li>
+            <li>Arabic Education Videos</li>
+            <li>Simple Python Tools</li>
+            <li>A perfume brand page</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <div class="card">
+        <h2>Contact</h2>
+        <p>You can reach me through my social media or email.</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 My Website</p>
+</footer>
+
+</body>
+</html>
